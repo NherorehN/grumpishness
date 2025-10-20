@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Schneider",
+    "age": 85,
+    "address": {
+        "street": "Jennifer Cape",
+        "city": "Anthonystad",
+        "state": "Montana",
+        "zip": "42840"
+    },
+    "contact": {
+        "phone": "391.767.9981x27636",
+        "servicePhone": "800211069"
+    },
+    "birthday": "1940-10-07",
+    "ip": "106.209.53.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Window live black sign fact.\nThousand need bill choice. Stand red among.\nOne together her his quickly improve help. Order of Mr art already staff nothing.",
+        "bio": "Trouble record positive ask wear civil seven church.\nNor lead near guy. Law world ahead American.\nPiece woman explain eye use political. Ahead arrive tonight or open."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
