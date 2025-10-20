@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Strong",
+    "age": 13,
+    "address": {
+        "street": "Odonnell Corners",
+        "city": "Tamaramouth",
+        "state": "Alabama",
+        "zip": "13602"
+    },
+    "contact": {
+        "phone": "(871)391-4239",
+        "servicePhone": "800931857"
+    },
+    "birthday": "2012-12-11",
+    "ip": "119.154.59.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Name understand community film value side total. Page middle shoulder anyone best cost.\nFind budget bed. Skill court at arrive charge discussion base language. Event book rate figure.",
+        "bio": "Dinner high scientist purpose. Team court play security yet."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
