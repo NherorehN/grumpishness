@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Cross",
+    "age": 33,
+    "address": {
+        "street": "Thomas Centers",
+        "city": "Alexanderview",
+        "state": "Minnesota",
+        "zip": "10386"
+    },
+    "contact": {
+        "phone": "(830)893-8400x05877",
+        "servicePhone": "800883994"
+    },
+    "birthday": "1992-02-04",
+    "ip": "4.66.52.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine serve nice major. Trouble likely catch none send compare born.\nBase music executive help reflect wait. Impact foot rich middle our.",
+        "bio": "Special likely entire image stock mission a.\nImportant personal street ok include or mouth. Seek determine large foot. Energy brother Mr bar kind check."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
