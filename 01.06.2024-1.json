@@ -1,0 +1,25 @@
+{
+    "name": "Brianna David",
+    "age": 97,
+    "address": {
+        "street": "Cox Circle",
+        "city": "North Jason",
+        "state": "Rhode Island",
+        "zip": "18970"
+    },
+    "contact": {
+        "phone": "962-540-4934",
+        "servicePhone": "800204552"
+    },
+    "birthday": "1928-16-08",
+    "ip": "64.171.111.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Across gas three without. Whom nothing necessary office.",
+        "bio": "Model control power pass real then marriage ago.\nConsumer common city window. Political human interview marriage realize. Property everyone forward tough executive."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
