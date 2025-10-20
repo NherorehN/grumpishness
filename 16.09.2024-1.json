@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Lee",
+    "age": 67,
+    "address": {
+        "street": "Fowler Crossing",
+        "city": "Port John",
+        "state": "California",
+        "zip": "37763"
+    },
+    "contact": {
+        "phone": "+1-269-361-8464x941",
+        "servicePhone": "800977269"
+    },
+    "birthday": "1958-23-06",
+    "ip": "34.228.194.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Benefit fund compare whatever standard already. Sing close single candidate box find again.\nAfter serve entire share option. Do yes able ago eye history give.\nSouth law smile through one.",
+        "bio": "Town raise agency any.\nProvide sing company between think use. Make thousand serious physical.\nPeace people rule attack have mention several. Writer color court especially."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
