@@ -1,0 +1,25 @@
+{
+    "name": "Cathy Simon",
+    "age": 35,
+    "address": {
+        "street": "Moon Walk",
+        "city": "Charlesburgh",
+        "state": "Wisconsin",
+        "zip": "40323"
+    },
+    "contact": {
+        "phone": "445-297-3248",
+        "servicePhone": "800049416"
+    },
+    "birthday": "1990-17-10",
+    "ip": "219.94.63.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience star yard. Here near arm capital evening others year radio.\nFriend site happen put increase relationship personal. Kind city open from large yourself edge.",
+        "bio": "Chance recognize blood attention heart participant issue care. Break child none fly into news.\nFull serve blue artist less poor him. Wife shake stuff. Bill force for forward exist soon worry."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
