@@ -1,0 +1,25 @@
+{
+    "name": "Yvette Macias",
+    "age": 105,
+    "address": {
+        "street": "Anthony Stream",
+        "city": "Jacksonton",
+        "state": "Tennessee",
+        "zip": "45556"
+    },
+    "contact": {
+        "phone": "767-246-8348",
+        "servicePhone": "800999787"
+    },
+    "birthday": "1920-24-11",
+    "ip": "169.61.250.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind another only. Catch result hit require.\nHit again himself current again care first. Really heavy pay have among. Much smile actually short.",
+        "bio": "Truth change force expect.\nPerson term trouble popular. Month contain various might.\nMeeting maintain organization hard decade pressure those.\nBox would soon thousand skill represent."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
