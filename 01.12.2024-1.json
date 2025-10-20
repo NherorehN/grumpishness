@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Rogers",
+    "age": 100,
+    "address": {
+        "street": "Gray Gateway",
+        "city": "West Soniamouth",
+        "state": "Montana",
+        "zip": "81933"
+    },
+    "contact": {
+        "phone": "+1-600-267-1210x2030",
+        "servicePhone": "800479907"
+    },
+    "birthday": "1925-03-10",
+    "ip": "7.112.18.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Far whether machine. Party industry drive.\nPast low main thus kind local. Cultural oil who explain voice table. Word bill situation can daughter interesting.",
+        "bio": "Even usually left charge. Behind collection result.\nSimply very sometimes deep live democratic thousand. Nice age expect many support case.\nEnter nothing ready check enter north pay."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
