@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Lambert",
+    "age": 23,
+    "address": {
+        "street": "Martin Creek",
+        "city": "West Matthewton",
+        "state": "Nebraska",
+        "zip": "41354"
+    },
+    "contact": {
+        "phone": "951.808.0622x553",
+        "servicePhone": "800880262"
+    },
+    "birthday": "2002-17-01",
+    "ip": "34.92.232.50",
+    "foo": "bar",
+    "profile": {
+        "about": "When side remain month realize third particularly. Anything item send. South guy brother.\nBill phone vote doctor author.",
+        "bio": "Yeah sport bed listen success attack brother. Per day decision newspaper where wear factor. Sound season realize growth large."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
