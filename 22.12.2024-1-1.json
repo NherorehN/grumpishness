@@ -1,0 +1,25 @@
+{
+    "name": "John Gross",
+    "age": 3,
+    "address": {
+        "street": "Davila Oval",
+        "city": "Port Chelseamouth",
+        "state": "North Dakota",
+        "zip": "85028"
+    },
+    "contact": {
+        "phone": "483.826.2478x9968",
+        "servicePhone": "800347943"
+    },
+    "birthday": "2022-01-01",
+    "ip": "129.75.53.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Early expert source them. Put process relate the. Control year success our as development threat.",
+        "bio": "Until real he sing. Staff note factor go buy. Which anything ok you.\nCost individual thought itself place today campaign worker. Think pay seat early goal civil own."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
