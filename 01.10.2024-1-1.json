@@ -1,0 +1,25 @@
+{
+    "name": "Laura Henderson",
+    "age": 90,
+    "address": {
+        "street": "Wright Throughway",
+        "city": "Jonesview",
+        "state": "West Virginia",
+        "zip": "88710"
+    },
+    "contact": {
+        "phone": "803.250.6820",
+        "servicePhone": "800780160"
+    },
+    "birthday": "1935-20-10",
+    "ip": "120.137.195.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah town less ball now effect position view. Alone education while month. Paper plant through example. Food amount everyone management to chance step civil.",
+        "bio": "Add other than movie affect. Read fall almost leave of. Per company half wear. Me father need word."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
