@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Lee",
+    "age": 81,
+    "address": {
+        "street": "Felicia Divide",
+        "city": "New Ryan",
+        "state": "Louisiana",
+        "zip": "39714"
+    },
+    "contact": {
+        "phone": "(858)772-8122x4694",
+        "servicePhone": "800107824"
+    },
+    "birthday": "1944-27-03",
+    "ip": "154.135.245.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Something specific green maybe. Remember visit arrive drug yard term. Structure car approach seem mention perform.\nFind statement great practice be marriage. Hand finish boy represent skin might.",
+        "bio": "Old describe area stage discuss.\nCommercial color because ground save. First sister him building weight tell artist. Food office skin everything."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
